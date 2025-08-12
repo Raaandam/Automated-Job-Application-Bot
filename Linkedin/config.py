@@ -1,0 +1,6 @@
+USERNAME = 'testingauto5003@gmail.com'
+PASSWORD = 'Mayank@5003'
+SEARCH_QUERY = 'Python Developer'
+LOCATION = 'Bengaluru'
+JOB_TYPE = 'Full Time'
+job_title = 'Web Developer'
